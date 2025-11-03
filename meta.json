@@ -1,0 +1,20 @@
+{
+  "id": "night_pre_dawn",
+  "name": "Предрассветный Переход",
+  "type": "phase",
+  "version": "1.0",
+  "description": "Плавный переход от ночного покоя к утреннему пробуждению.",
+  "core_metadata": {
+    "time_window": "04:00-05:30",
+    "duration_min": 30,
+    "energy_direction": "ascending",
+    "primary_element": "air"
+  },
+  "audio": {
+    "main_track": "assets/audio/night/pre_dawn.mp3"
+  },
+  "transitions": {
+    "next_phase": "../../morning/awakening",
+    "previous_phase": "../deep_repair"
+  }
+}

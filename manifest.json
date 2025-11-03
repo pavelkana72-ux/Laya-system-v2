@@ -1,0 +1,37 @@
+{
+  "system_name": "Laya System v2",
+  "version": "2.0.0",
+  "description": "Циклическая система из 16 фаз для восстановления внутреннего ритма.",
+  "author": "laya_system",
+  "created": "2025-11-03",
+  "updated": "2025-11-03",
+  "cycle_order": [
+    "morning/awakening",
+    "morning/activation",
+    "morning/intention",
+    "morning/transition_to_day",
+    "day/focus",
+    "day/creation",
+    "day/grounding",
+    "day/transition_to_evening",
+    "evening/release",
+    "evening/fire_rituals",
+    "evening/integration",
+    "evening/transition_to_night",
+    "night/rest",
+    "night/dream",
+    "night/deep_repair",
+    "night/pre_dawn_transition"
+  ],
+  "time_anchors": {
+    "morning_start": "05:00",
+    "day_start": "09:00",
+    "evening_start": "17:00",
+    "night_start": "22:00"
+  },
+  "content_summary": {
+    "total_phases": 16,
+    "completed_phases": 16,
+    "remaining_phases": 0
+  }
+}
